@@ -1,0 +1,18 @@
+name: First CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+      - feature-login
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download Repository
+        uses: actions/checkout@v4
+
+      - name: Show Message
+        run: echo "CI Pipeline Running Successfully"
